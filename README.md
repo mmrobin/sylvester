@@ -8,7 +8,7 @@ This algorithm was developed as part of the 2024 and 2025 Illinois Mathematics L
 This work was presented as part of an invited talk at the Mathematical Congress of the Americas 2025 session on combinatorial number theory. The slides are available in `slides.pdf`.
 
 ## Example
-An example plaintext proof log is available in `example`, certifying the computation of the compressed matrix $CS_{10}$ with determinant $55$.
+An example plaintext proof log is available in `example`, certifying the computation of the compressed matrix $S_{10}$ with determinant $55$.
 
 ## Status
 Under construction; mathematical exposition forthcoming.
